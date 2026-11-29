@@ -1,0 +1,9 @@
+[project]
+name = "aegra-image"
+version = "0.0.0"
+description = "Pinned Aegra runtime for the container image. Renovate bumps the aegra-cli pin; uv.lock holds the rest."
+requires-python = ">=3.12"
+dependencies = [
+  # aegra-cli pins a matching aegra-api (~=). Image version tag is derived from this pin.
+  "aegra-cli==0.13.0",
+]

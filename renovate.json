@@ -1,0 +1,12 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", "docker:pinDigests", "helpers:pinGitHubActionDigests"],
+  "lockFileMaintenance": { "enabled": true, "schedule": ["before 6am on monday"] },
+  "packageRules": [
+    {
+      "description": "Aegra releases: one PR per upstream bump, never auto-merged.",
+      "matchPackageNames": ["aegra-cli"],
+      "automerge": false
+    }
+  ]
+}
