@@ -44,7 +44,7 @@ wheels = [
 
 [[package]]
 name = "aegra-cli"
-version = "0.13.0"
+version = "0.13.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aegra-api" },
@@ -53,9 +53,9 @@ dependencies = [
     { name = "python-dotenv" },
     { name = "rich" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1b/0c/2038cf3ab7febe86a27297a788c1fc1dc6c7937d4541034329941f618ea1/aegra_cli-0.13.0.tar.gz", hash = "sha256:379be2fa6edabfb6d5a38c8c9d6fa5f2d9ff9390d73109fb8ccf340342135c23", size = 53580, upload-time = "2026-11-28T08:56:45.131Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/07/3a/d93dcc56bbfc8e1161668b07e9945134236b02bf46c178525442d6ab61e0/aegra_cli-0.13.2.tar.gz", hash = "sha256:1760971349ef3199422928974acab094ec8c39f7406adbc2d605b62bcd320c73", size = 53581, upload-time = "2026-12-03T09:18:27.069Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/dc/3c/d637b0f487a998eb7cd8894e414bef4f320ddebf592e47e6eb2d7ac13197/aegra_cli-0.13.0-py3-none-any.whl", hash = "sha256:5725d214fe2a304bedb6de710ddb814aa2d42ecd66a9a3b50a5621cd8ce2737b", size = 39247, upload-time = "2026-11-28T08:56:44.214Z" },
+    { url = "https://files.pythonhosted.org/packages/9e/97/73938a1a9845a75107c37c66878d01b14297cb5906dcbf42e60d88c01cd0/aegra_cli-0.13.2-py3-none-any.whl", hash = "sha256:94657cc2fa1862b7be500bf9f23bfd3516f656b312e82514e863ea7f4233ba74", size = 39249, upload-time = "2026-12-03T09:18:26.089Z" },
 ]
 
 [[package]]
@@ -67,7 +67,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "aegra-cli", specifier = "==0.13.0" }]
+requires-dist = [{ name = "aegra-cli", specifier = "==0.13.2" }]
 
 [[package]]
 name = "alembic"
